@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Generator" content="Vscode">
+    <meta name="Author" content="Vyshnavi">
+    <meta name="Description" content="It is a registration form for students including their details,course  details, address details.">
+    <meta http-equiv="refresh" content="30">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+</head>
+<body bgcolor="pink">
+    <center>
+        <h1>Student Registration Form</h1>
+        <form action="Register">
+            <fieldset>
+            <legend>Student Details</legend>
+            Student name: 
+             <input type="text" placeholder="First Name">
+            <input type="text" placeholder="Last Name"><br><br>
+            Roll No: <input type="text" name="rollno"><br><br>
+            Father's name: <input type="text" name="father's name"><br><br>
+            Date of Birth: <input type="date" name="dob"><br><br>
+            Email ID: <input type="text" name="email"><br><br>
+            Password: <input type="password" name="pword"><br><br>
+            Gender: <input type="radio" name="male">Male <input type="radio" name="female">Female<br><br>
+            Department: <input type="checkbox" name="dept1" value="cse">CSE <input type="checkbox" name="dept2" value="ece">ECE <input type="checkbox" name="dept3" value="civil">CIVIL <input type="checkbox" name="dept4"
+             value="it">IT<br><br>
+            </fieldset>
+            <fieldset>
+                <legend>Course Details</legend>
+             <label for="course">Course: </label>
+             <select name="course">
+                <optgroup label="programming languages">
+                    <option value="python">Python</option>
+                    <option value="java">Java</option>
+                    <option value="datascience">DataScience</option>
+                    <option value="data analytics">Data Analytics</option>
+                    <option value="data cloud">Data Cloud</option>
+                </optgroup>
+             </select><br><br>
+             student Photo: <input type="file" name="file"><br><br>
+            </fieldset>
+            <fieldset>
+                <legend>Contact Information</legend>
+             City: <input type="text" name="city" width="100"><br><br>
+             Address: <textarea name="address"></textarea><br><br>
+             Mobile Number: <input type="tel" pattern="[0-9]{10}"><br><br>
+             <input type="Submit" value="Register">
+        </fieldset>
+        </form>
+    </center>
+</body>
+</html>
