@@ -1,0 +1,29 @@
+div{
+    width:200px;
+    border-color:black;
+    border-style:dashed;
+    margin-left:40px;
+    margin-top:60px;
+    padding-right:50px;
+    border-width:10px;
+}
+#one
+{
+
+    color:red;
+    text-shadow:2px 2px black;
+    border-top-right-radius:20px;
+    border-bottom-left-radius:30px;
+    border-color:purple;
+    box-shadow:12px 12px 10px 5px grey;
+}
+#two
+{
+    color:blue;
+    text-shadow:2px 2px red;
+    border-top-left-radius:80px;
+    border-bottom-right-radius:80px;
+    border-color:green;
+    box-shadow:12px 12px 10px 5px black;
+}
+

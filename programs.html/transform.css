@@ -1,0 +1,20 @@
+div {
+    color:green;
+    border-color:yellow;
+    border-style:solid;
+    width:30px;
+    margin-left:40px;
+    margin-top:60px;
+    padding-right:100px;
+    border-width:50px;
+    border-bottom-right-radius:30px;
+    border-top-left-radius:30px;
+    background-color:cyan;
+    text-shadow:2px 2px 5px grey;
+}
+div:hover
+{
+  transform:rotate(360deg);
+  transition-delay:10s;
+  transition-duration:60s;
+}

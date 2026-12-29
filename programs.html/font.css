@@ -1,0 +1,47 @@
+div{
+    color:red;
+    border-color:yellow;
+    border-style:dashed;
+    margin-top:30px;
+    margin-left:20px;
+    padding-right:30px;
+    border-width:10px;
+}
+#first
+{
+    color:blue;
+    border-style:dotted;
+    border-width:10px;
+    margin-right:20px;
+    margin-bottom:10px;
+    padding-left:40px;
+    font-family:arial;
+    font-size:30px;
+    font-style:italic;
+}
+#second
+{
+    color:cyan;
+    border-style:dashed;
+    border-width:30px;
+    margin:40px;
+    padding:30px;
+    font-family:impact;
+    font-size:20px;
+    font-style:bold;
+}
+#third
+{
+    color:green;
+    border-style:solid;
+    border-width:40px;
+    margin-left:10px;
+    margin-top:10px;
+    padding-right:20px;
+    padding-bottom:20px;
+    font-family:georgia;
+    font-size:40px;
+    font-style:italic small-caps bold;
+
+
+}
